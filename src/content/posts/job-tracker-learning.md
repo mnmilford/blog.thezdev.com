@@ -24,7 +24,7 @@ Everything I'm working toward is a track. Each track gets milestones, which can 
 
 The practice-test chart is my favorite part. Every score lands on a little trend line next to the exam's pass mark, so I can watch the line climb toward the goal. When it sits comfortably above, I book the exam. That's a lot more satisfying than guessing whether I'm ready.
 
-Up top is the week at a glance: hours so far against a weekly goal, one bar per day, and a streak counter. I'm a sucker for a streak. On the right, what's due next and what I logged recently. Press `t` to flip between applications and learning, and `l` to log time from anywhere.
+Up top is the week at a glance: hours so far against a weekly goal, one bar per day, and a streak counter. On the right, what's due next and what I logged recently. Press `t` to flip between applications and learning, and `l` to log time from anywhere.
 
 <figure class="shot">
   <a href="/images/job-tracker-learning/learning-tab.webp"><img src="/images/job-tracker-learning/learning-tab.webp" alt="The Learning tab: this week's study time against a goal, a Salesforce Platform Administrator track with six milestones and a practice-test trend against a 65 percent pass mark, and a rail of upcoming milestones and recent sessions" width="1600" height="1000" loading="lazy" /></a>
