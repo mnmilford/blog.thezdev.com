@@ -35,7 +35,7 @@ Up top is the week at a glance: hours so far against a weekly goal, one bar per 
 
 The tracks started as a nine-week plan built around about 12 hours of study a week. I'm putting in a lot more than that now, so by day one the dates were already wrong. The Salesforce exam moved up from mid-February to the end of January, and Security+ came in from May to the end of February. Fixing that one milestone at a time would have been a chore, so the tab learned to reschedule.
 
-Every track has a Reschedule button. Pick a new finish date and the open milestones spread out to fit, with the last one landing on that date and the rest keeping their spacing. Or move every date by a set number of days. Before anything saves, it shows each milestone's old date next to its new one, and there's an Undo after.
+Every track has a Reschedule button. Pick a new finish date and the open milestones spread out to fit, with the last one landing on that date and the rest keeping their spacing. Or move every date by a set number of days. Before anything saves, it shows each milestone's old date next to its new one, and there's an Undo after. That's how I moved the Salesforce and Security+ dates: two tracks, a couple of clicks each.
 
 The part I like most happens on its own. When I tick off a milestone early, the app notices and asks if I want to pull the rest of the track in by the same number of days. One click, and the plan catches up with me. It works the other way too, if something takes longer than planned. Finished milestones stay where they are, and pulling the plan in never turns anything overdue.
 
