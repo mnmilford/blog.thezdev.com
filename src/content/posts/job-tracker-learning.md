@@ -8,7 +8,7 @@ draft: true
 
 Last month I wrote about [building a job tracker](/posts/slopware-job-tracker/) with a crew of AI agents. I figured that would be the end of it. Then I kept opening it every morning, and every morning I thought of one more thing it should do. So it grew.
 
-There are two new things since then. You can rate how an interview went, and there's a whole second tab for what I'm studying.
+There are two new things since then. You can rate how an interview went, and there's a whole second tab for what I'm studying, which can now rearrange its own schedule when I get ahead of it.
 
 The study tab went live on a Sunday night, and my study plan kicked off Monday morning. Good timing: day one of studying is also day one of the tool.
 
@@ -29,6 +29,19 @@ Up top is the week at a glance: hours so far against a weekly goal, one bar per 
 <figure class="shot">
   <a href="/images/job-tracker-learning/learning-tab.webp"><img src="/images/job-tracker-learning/learning-tab.webp" alt="The Learning tab: this week's study time against a goal, a Salesforce Platform Administrator track with six milestones and a practice-test trend against a 65 percent pass mark, and a rail of upcoming milestones and recent sessions" width="1600" height="1000" loading="lazy" /></a>
   <figcaption>Demo data from a made-up learner. That climb from 61 to 79 percent is the line I'm hoping to see.</figcaption>
+</figure>
+
+## When the plan changes
+
+The tracks started as a nine-week plan built around about 12 hours of study a week. I'm putting in a lot more than that now, so the dates were going to be wrong by the end of the first week. Fixing them one milestone at a time would have been a chore, so the tab learned to reschedule.
+
+Every track has a Reschedule button. Pick a new finish date and the open milestones spread out to fit, with the last one landing on that date and the rest keeping their spacing. Or move every date by a set number of days. Before anything saves, it shows each milestone's old date next to its new one, and there's an Undo after.
+
+The part I like most happens on its own. When I tick off a milestone early, the app notices and asks if I want to pull the rest of the track in by the same number of days. One click, and the plan catches up with me. It works the other way too, if something takes longer than planned. Finished milestones stay where they are, and pulling the plan in never turns anything overdue.
+
+<figure class="shot tall">
+  <a href="/images/job-tracker-learning/reschedule.webp"><img src="/images/job-tracker-learning/reschedule.webp" alt="The Reschedule dialog for a Salesforce Platform Administrator track: a new finish date two weeks sooner, and a preview of three milestones moving earlier by 3, 6 and 14 days" width="1040" height="944" loading="lazy" /></a>
+  <figcaption>Two weeks sooner. The preview shows every move before anything changes.</figcaption>
 </figure>
 
 ## The public page
@@ -60,9 +73,11 @@ Logging one moves the next step to "waiting to hear back," with a follow-up date
 
 Same setup as last time. I decided what it should do and how it should behave, Claude Code did the typing, and I reviewed what came back before it shipped. Most of my calls this round were about privacy: what a stranger should see, what should never leave the server, and what the page should do before I'm ready to share it. Those turned out to be the most interesting problems in the whole update.
 
+For the reschedule feature I added one more step: before it shipped, a second AI agent that hadn't seen any of the work reviewed it cold. It caught a real bug. My server was never told it lives in Austin. If its clock runs on UTC, as servers usually do, then after 6 p.m. here it already thinks it's tomorrow, and an evening reschedule would have landed a day off. Now the app uses my date instead of the server's, and that got fixed before I ever clicked the button.
+
 <table class="facts">
   <tbody>
-    <tr><td>Automated tests</td><td>50 last month, 88 now</td></tr>
+    <tr><td>Automated tests</td><td>50 last month, 101 now</td></tr>
     <tr><td>New database tables</td><td>3: tracks, milestones, study sessions</td></tr>
     <tr><td>Paths the public host answers</td><td>4</td></tr>
     <tr><td>JavaScript on the public page</td><td>none</td></tr>
