@@ -86,4 +86,4 @@ For the reschedule feature I added one more step: before it shipped, a second AI
   </tbody>
 </table>
 
-Check back in February. The plan is a certification on that page, with a heatmap full of squares underneath it.
+Check back in January. The plan is a certification on that page, with a heatmap full of squares underneath it.
