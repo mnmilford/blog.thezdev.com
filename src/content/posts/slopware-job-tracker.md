@@ -1,5 +1,5 @@
 ---
-title: Your Daily Dose of AI Slopware
+title: Building a Job Tracker with Six AI Agents
 description: I built a job tracker instead of applying to jobs.
 date: 2026-11-17
 tags: [Projects, Job tracker, Claude Code]
