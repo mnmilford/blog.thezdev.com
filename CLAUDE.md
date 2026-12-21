@@ -16,7 +16,7 @@ This is not the main business site. thezdev.com will be its own site later; don'
   Add a few specific tags after it (e.g. `Zoho`, `Zoho CRM`, `Deluge`). Zoho posts carry the `Zoho` tag, which has its own page under `/tags/` but no header link. Reuse existing tags before inventing new ones; check `/tags/` or grep the posts.
 - `draft: true` keeps a post off the live site. Note the repo is public, so drafts are readable on GitHub.
 - `src/content/posts/example-post.md` shows every formatting option. It stays a draft.
-- Images go in `public/images/` and are referenced as `/images/name.png`. Always write alt text.
+- Images go in `public/images/` and are referenced as `/images/name.png`. Always write alt text. To make a picture open in the post's image viewer (`src/components/Lightbox.astro`: arrows, swipes, Escape), wrap it in a link to its own file, as the job tracker posts do: `<figure class="shot"><a href="/images/x.webp"><img src="/images/x.webp" alt="..."></a><figcaption>...</figcaption></figure>`.
 - Posts with three or more `##`/`###` headings get an "On this page" contents list automatically (`src/components/Toc.astro`): a sticky left sidebar on wide screens, a collapsed box under the title on smaller ones. Headings are the navigation, so keep them short.
 
 ## Voice
