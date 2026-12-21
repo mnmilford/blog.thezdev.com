@@ -2,7 +2,7 @@
 
 Michael Milford's blog, under The Z Dev name (his Zoho consulting business for small businesses and nonprofits). It is not Zoho-only: Zoho posts sit alongside personal projects and other thoughts, separated by tags. Prospective clients are an important audience, so Zoho posts are written for owners and operators, not developers. Astro static site, deployed to GitHub Pages at https://blog.thezdev.com.
 
-Site-wide copy (header, tagline in `src/site.ts`) stays general: don't make it Zoho-specific, and don't put years of experience on it (Michael's call, 2026-11-17).
+Site-wide copy (header, tagline in `src/site.ts`) stays general: don't make it Zoho-specific, and don't put years of experience on it (Michael's call, 2026-11-17). The tagline speaks to potential employers and clients: it's about learning tech and AI by building real tools (Michael's call, 2026-12-21). Zoho is not a header link (same call).
 
 This is not the main business site. thezdev.com will be its own site later; don't link to it until it exists.
 
@@ -10,11 +10,10 @@ This is not the main business site. thezdev.com will be its own site later; don'
 
 - One Markdown file per post in `src/content/posts/`. The file name is the URL: `zoho-one-vs-crm-plus.md` publishes at `/posts/zoho-one-vs-crm-plus/`. Use short lowercase slugs and don't rename a file once it's published (that breaks links).
 - Frontmatter: `title`, `description` (one or two sentences; used on the home page, in search results, and in link previews), `date` (YYYY-MM-DD), optional `updated`, `tags`, `draft`.
-- Tags are how posts are grouped (each tag gets a page under `/tags/`). Every post gets exactly one of the three broad tags, spelled exactly like this:
-  - `Zoho`: Zoho how-tos, implementation lessons, product opinions.
+- Tags are how posts are grouped (each tag gets a page under `/tags/`). Every post gets exactly one of the two broad tags (the header links), spelled exactly like this:
   - `Projects`: things Michael builds.
-  - `Notes`: everything else.
-  Add a few specific tags after it (e.g. `Zoho CRM`, `Deluge`). Reuse existing tags before inventing new ones; check `/tags/` or grep the posts.
+  - `Notes`: everything else, including Zoho how-tos, implementation lessons and product opinions.
+  Add a few specific tags after it (e.g. `Zoho`, `Zoho CRM`, `Deluge`). Zoho posts carry the `Zoho` tag, which has its own page under `/tags/` but no header link. Reuse existing tags before inventing new ones; check `/tags/` or grep the posts.
 - `draft: true` keeps a post off the live site. Note the repo is public, so drafts are readable on GitHub.
 - `src/content/posts/example-post.md` shows every formatting option. It stays a draft.
 - Images go in `public/images/` and are referenced as `/images/name.png`. Always write alt text.
