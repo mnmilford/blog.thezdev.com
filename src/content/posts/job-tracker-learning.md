@@ -10,7 +10,7 @@ Last month I wrote about [building a job tracker](/posts/slopware-job-tracker/) 
 
 There are two new things since then. You can rate how an interview went, and there's a whole second tab for what I'm studying, which can now rearrange its own schedule when I get ahead of it.
 
-The study tab went live on a Sunday night, and my study plan kicked off Monday morning. Good timing: day one of studying is also day one of the tool.
+The study tab went live last night, and my study plan kicked off this morning. Good timing: day one of studying is also day one of the tool.
 
 ## Why it needed one
 
@@ -33,7 +33,7 @@ Up top is the week at a glance: hours so far against a weekly goal, one bar per 
 
 ## When the plan changes
 
-The tracks started as a nine-week plan built around about 12 hours of study a week. I'm putting in a lot more than that now, so the dates were going to be wrong by the end of the first week. Fixing them one milestone at a time would have been a chore, so the tab learned to reschedule.
+The tracks started as a nine-week plan built around about 12 hours of study a week. I'm putting in a lot more than that now, so by day one the dates were already wrong. The Salesforce exam moved up from mid-February to the end of January, and Security+ came in from May to the end of February. Fixing that one milestone at a time would have been a chore, so the tab learned to reschedule.
 
 Every track has a Reschedule button. Pick a new finish date and the open milestones spread out to fit, with the last one landing on that date and the rest keeping their spacing. Or move every date by a set number of days. Before anything saves, it shows each milestone's old date next to its new one, and there's an Undo after.
 
@@ -86,4 +86,4 @@ For the reschedule feature I added one more step: before it shipped, a second AI
   </tbody>
 </table>
 
-Check back in January. The plan is a certification on that page, with a heatmap full of squares underneath it.
+Check back at the end of January. The plan is a Salesforce certification on that page by then, with a heatmap full of squares underneath it.
