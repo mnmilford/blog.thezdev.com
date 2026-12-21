@@ -3,7 +3,7 @@ title: My Job Tracker Has a Learning Tab Now
 description: The job tracker now keeps track of what I'm studying, and it can publish a page that shows the work as it happens.
 date: 2026-12-21
 tags: [Projects, Job tracker, Claude Code]
-draft: true
+draft: false
 ---
 
 Last month I wrote about [building a job tracker](/posts/slopware-job-tracker/) with a crew of AI agents. I figured that would be the end of it. Then I kept opening it every morning, and every morning I thought of one more thing it should do. So it grew.
