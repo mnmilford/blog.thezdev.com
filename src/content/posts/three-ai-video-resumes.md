@@ -3,7 +3,7 @@ title: Three AIs Made My Video Resume
 description: I gave Claude, Codex and Gemini the same job, then built a portfolio site around the results. The labs got a film of their own.
 date: 2026-12-24
 tags: [Projects, Claude Code, Portfolio]
-draft: true
+draft: false
 ---
 
 On Wednesday morning I typed what I called "a bit of a strange request" into Claude Code. I wanted a promotional video for myself, a video resume of sorts, for a portfolio site that didn't exist yet.
