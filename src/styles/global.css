@@ -484,6 +484,14 @@ pre {
   border: 1px solid var(--border);
   border-radius: var(--radius);
 }
+.prose figure.shot video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #0c0f0e;
+  border-radius: var(--radius);
+}
 .prose figure.shot.tall img {
   max-width: 30rem;
   margin: 0 auto;
