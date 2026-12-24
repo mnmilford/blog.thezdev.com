@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { SITE, SECTIONS } from '../site';
+import { SITE, SITES, SECTIONS } from '../site';
 import { tagSlug } from '../lib/posts';
 
 interface Props {
@@ -59,6 +59,9 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
           {nav.map((item) => (
             <a href={item.href} aria-current={item.current}>{item.name}</a>
           ))}
+        </nav>
+        <nav class="sites" aria-label="Michael's other sites">
+          {SITES.map((site) => <a href={site.href}>{site.name}</a>)}
         </nav>
       </div>
     </header>

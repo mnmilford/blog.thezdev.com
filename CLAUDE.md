@@ -4,7 +4,7 @@ Michael Milford's blog, under The Z Dev name (his Zoho consulting business for s
 
 Site-wide copy (header, tagline in `src/site.ts`) stays general: don't make it Zoho-specific, and don't put years of experience on it (Michael's call, 2026-11-17). The tagline speaks to potential employers and clients: it's about learning tech and AI by building real tools (Michael's call, 2026-12-21). Zoho is not a header link (same call).
 
-This is not the main business site. thezdev.com will be its own site later; don't link to it until it exists.
+This is not the main site. thezdev.com is his portfolio. The header links to it, to labs.thezdev.com and to GitHub (`SITES` in `src/site.ts`; Michael's call, 2026-12-24).
 
 ## Writing a post
 

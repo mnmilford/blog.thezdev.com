@@ -98,9 +98,9 @@ a:hover {
 }
 .site-header .wrap {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  gap: 0.5rem 1.25rem;
   padding-top: 0.875rem;
   padding-bottom: 0.875rem;
 }
@@ -134,6 +134,20 @@ a:hover {
   display: flex;
   gap: 1.25rem;
   font-size: 0.95rem;
+}
+.site-header .brand {
+  margin-right: auto;
+}
+.site-header .sites {
+  border-left: 1px solid var(--border);
+  padding-left: 1.25rem;
+}
+@media (max-width: 640px) {
+  .site-header .sites {
+    flex-basis: 100%;
+    border-left: 0;
+    padding-left: 0;
+  }
 }
 .site-header nav a {
   color: var(--muted);
